@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terraform Mart</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f5f9;
+        }
+        header {
+            background: #7b42bc;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+        .product {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 3px 12px #ddd;
+        }
+        button {
+            background: #7b42bc;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .emoji {
+            font-size: 60px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Terraform Mart</h1>
+    <p>Deployed using Terraform and Docker</p>
+    <p>Cart: <span id="cart">0</span> items</p>
+</header>
+
+<div class="products">
+    <div class="product">
+        <div class="emoji">💻</div>
+        <h2>Laptop</h2>
+        <p>₹45,000</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <div class="emoji">🎧</div>
+        <h2>Headphones</h2>
+        <p>₹2,500</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <div class="emoji">📱</div>
+        <h2>Smartphone</h2>
+        <p>₹25,000</p>
+        <button onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<footer>
+    Terraform | Docker | Nginx | DevOps
+</footer>
+
+<script>
+    let count = 0;
+
+    function addToCart() {
+        count++;
+        document.getElementById("cart").textContent = count;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Terraform provider files
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Generated manifests
+rendered.yaml
