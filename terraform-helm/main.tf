@@ -21,6 +21,10 @@ resource "helm_release" "mart" {
   namespace        = "terraform-mart-helm"
   create_namespace = true
 
+  values = [
+    file("${path.module}/mart-chart/values.yaml")
+  ]
+
   wait    = true
   timeout = 300
 }
