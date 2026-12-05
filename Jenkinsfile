@@ -30,7 +30,7 @@ pipeline {
             steps {
                 withCredentials([
                     usernamePassword(
-                        credentialsId: 'quay-credentials',
+                        credentialsId: 'quay-robot-creds',
                         usernameVariable: 'QUAY_USER',
                         passwordVariable: 'QUAY_PASSWORD'
                     )
