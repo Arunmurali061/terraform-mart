@@ -4,7 +4,7 @@ replicaCount: 5
 image:
   repository: quay.io/arunmdevops/terraform-mart
   pullPolicy: Always
-  tag: "ci-2"
+  tag: "ci-4"
 
 imagePullSecrets: []
 nameOverride: ""
